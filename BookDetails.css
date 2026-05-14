@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+.details-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111, #000);
+  color: white;
+  overflow-x: hidden;   /* prevents sideways scroll */
+}
+
+
+/* GRID LAYOUT */
+.details-grid {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  height: calc(100vh - 70px);
+  width: 100%;
+}
+
+/* MAP */
+.map-section {
+  height: 100%;
+  overflow: hidden;
+}
+
+
+.map-full {
+  width: 100%;
+  height: 100%;
+}
+
+/* RIGHT PANEL */
+.details-panel {
+  padding: 40px;
+  background: #0f0f0f;
+  border-left: 1px solid #222;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.details-panel h2 {
+  margin-bottom: 20px;
+}
+
+/* TRIP BOX */
+.trip-box {
+  background: #111;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #222;
+  margin-bottom: 20px;
+}
+
+/* OPTIONS */
+.option-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.option-group button {
+  flex: 1;
+  padding: 12px;
+   background: #111;
+  color: #ccc;   /* 🔥 not full white */
+  border: 1px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-group button.active {
+   background: white !important;
+  color: black !important;   /* 🔥 FORCE FIX */
+  border-color: white;
+}
+
+/* FIELDS */
+.field {
+  margin-bottom: 15px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px;
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 8px;
+}
+
+/* PRICE */
+.price-box {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+/* TERMS */
+.terms-box {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+.terms-box ul {
+  padding-left: 18px;
+}
+
+/* BUTTON */
+.confirm-btn {
+  width: 100%;
+  padding: 15px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* LOGIN POPUP */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-box {
+  background: #111;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+  text-align: center;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.error {
+  color: red;
+  font-size: 13px;
+  display: block;
+  margin-top: 4px;
+}
+
+.time-row {
+  display: flex;
+  gap: 10px;
+}
+
+.time-row input {
+  flex: 2;
+}
+
+.time-row select {
+  flex: 1;
+  background: #111;
+  color: white;
+}
+
+.error {
+  color: #ff4d4d;
+  font-size: 13px;
+  margin-top: 5px;
+}
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #333;
+  background: #111;
+  color: white;
+}
+

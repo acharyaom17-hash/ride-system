@@ -1,0 +1,317 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111, #000);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= SIDEBAR ================= */
+.admin-sidebar {
+  width: 230px;
+  background: rgba(15, 15, 15, 0.9);
+  border-right: 1px solid #222;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(10px);
+}
+
+.admin-sidebar .logo {
+  margin-bottom: 30px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Links */
+.admin-sidebar a {
+  color: #bbb;
+  padding: 12px;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Hover */
+.admin-sidebar a:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  transform: translateX(5px);
+}
+
+/* Active */
+.active-link {
+  background: linear-gradient(135deg, #4da6ff, #1e90ff);
+  color: white !important;
+  box-shadow: 0 0 10px rgba(77, 166, 255, 0.5);
+}
+
+/* ================= CONTENT ================= */
+.admin-content {
+  flex: 1;
+  padding: 30px;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ================= TABLE ================= */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(17, 17, 17, 0.9);
+  border: 1px solid #222;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 14px;
+  border-bottom: 1px solid #222;
+  text-align: left;
+}
+
+.admin-table th {
+  color: #aaa;
+  font-weight: 500;
+}
+
+/* Row hover */
+.row-hover:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+/* ================= BUTTONS ================= */
+.update-btn {
+  background: linear-gradient(135deg, #3498db, #1e90ff);
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #e74c3c, #ff4d4d);
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effects */
+.update-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+/* ================= STATUS BADGES ================= */
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-badge.completed {
+  background: rgba(77, 255, 136, 0.15);
+  color: #4dff88;
+}
+
+.status-badge.pending {
+  background: rgba(255, 204, 0, 0.15);
+  color: #ffcc00;
+}
+
+.status-badge.ongoing {
+  background: rgba(77, 166, 255, 0.15);
+  color: #4da6ff;
+}
+
+/* ================= FILTERS ================= */
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* Inputs & Select */
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  border: 1px solid #333;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+/* Fix dropdown */
+.filters select option {
+  background: #111;
+  color: white;
+}
+
+/* Hover */
+.filters input:hover,
+.filters select:hover {
+  border-color: #4da6ff;
+  box-shadow: 0 0 6px rgba(77, 166, 255, 0.4);
+}
+
+/* Focus */
+.filters input:focus,
+.filters select:focus {
+  border-color: #4da6ff;
+  box-shadow: 0 0 12px rgba(77, 166, 255, 0.6);
+}
+
+/* Button */
+.filter-btn {
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #4da6ff, #1e90ff);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(77, 166, 255, 0.4);
+}
+
+/* ================= CARDS ================= */
+.feedback-card {
+  background: rgba(17, 17, 17, 0.9);
+  border: 1px solid #222;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.pricing-box {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.active {
+  background: linear-gradient(135deg, #4da6ff, #1e90ff);
+  color: white !important;
+  border-radius: 8px;
+}
+/* STATUS COLORS */
+.status-red {
+  background: rgba(255, 77, 77, 0.1);
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.status-green {
+  background: rgba(77, 255, 136, 0.1);
+  color: #4dff88;
+  border: 1px solid #4dff88;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+/* REMOVE WHITE DROPDOWN */
+select {
+  background: #111;
+  color: white;
+  border: 1px solid #333;
+}
+.status-green {
+  background: rgba(77, 255, 136, 0.1);
+  color: #4dff88;
+  border: 1px solid #4dff88;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.status-red {
+  background: rgba(255, 77, 77, 0.1);
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+select {
+  background: #111;
+  color: white;
+  border: 1px solid #333;
+}
+/* Pending / Ongoing → Yellow */
+.status-badge.booked {
+  background: rgba(255, 200, 0, 0.15);
+  color: #ffcc00;
+  border: 1px solid #ffcc00;
+}
+
+/* Completed → Green */
+.status-badge.completed {
+  background: rgba(0, 255, 120, 0.15);
+  color: #4dff88;
+  border: 1px solid #4dff88;
+}
+
+/* Cancelled → Red */
+.status-badge.cancelled {
+  background: rgba(255, 80, 80, 0.15);
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+}
+
+/* Paid → Green */
+.status-badge.paid {
+  background: rgba(0, 255, 120, 0.15);
+  color: #4dff88;
+  border: 1px solid #4dff88;
+}
+
+/* Unpaid → Red */
+.status-badge.unpaid {
+  background: rgba(255, 80, 80, 0.15);
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+}

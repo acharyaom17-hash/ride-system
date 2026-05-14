@@ -1,0 +1,76 @@
+.ride-page {
+  padding-top: 80px;
+  background: #000;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* MAP */
+.ride-map {
+  height: 320px;
+  width: 100%;
+}
+
+.map-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* OPTIONS */
+.ride-options {
+  padding: 20px;
+}
+
+.ride-options h2 {
+  margin-bottom: 15px;
+}
+
+/* RIDE CARD */
+.ride-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #222;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.ride-card:hover {
+  border-color: #fff;
+}
+
+.ride-card.active {
+  border: 2px solid #fff;
+  background: #1a1a1a;
+}
+
+.ride-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ride-icon {
+  font-size: 22px;
+}
+
+.ride-right {
+  text-align: right;
+}
+
+/* CONFIRM BUTTON */
+.confirm-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}

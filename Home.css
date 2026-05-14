@@ -1,0 +1,447 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #0f0f0f, #000);
+  display: flex;
+  align-items: center;
+  padding: 120px 80px;
+  overflow: hidden;
+}
+
+/* animated glow */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #ffffff10, transparent 70%);
+  top: -200px;
+  left: -200px;
+  animation: floatGlow 12s infinite ease-in-out;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #ffffff08, transparent 70%);
+  bottom: -200px;
+  right: -200px;
+  animation: floatGlow 14s infinite ease-in-out reverse;
+}
+
+@keyframes floatGlow {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(40px); }
+  100% { transform: translateY(0px); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= HERO TEXT ================= */
+.hero-text h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #fff, #aaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+  color: #bbb;
+  font-size: 18px;
+  max-width: 450px;
+}
+
+.hero-vehicle {
+  width: 420px;
+  margin-top: 30px;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.8));
+
+  transition: transform 0.3s;
+}
+
+.hero-vehicle:hover {
+  transform: scaleX(1) translateX(10px);
+}
+
+/* ================= BOOKING CARD ================= */
+.booking-box {
+  background: #ffffff;            /* pure white box */
+  padding: 45px;
+  border-radius: 24px;
+  width: 460px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+
+
+@keyframes floatCard {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* ================= INPUTS ================= */
+/* ================= INPUTS ================= */
+.auto-box {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+/* white outer frame */
+.input-frame {
+  background: #fff;          /* pure white surround */
+  padding: 3px;              /* thickness of white border */
+  border-radius: 18px;
+}
+
+/* actual input */
+.booking-box input {
+  width: 100%;
+  padding: 22px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+
+  background: #000;        /* black inside */
+  color: #fff;             /* white text */
+  border: 2px solid #000;  /* black border */
+
+  font-size: 18px;
+}
+
+.booking-box input::placeholder {
+  color: #888;
+}
+
+
+
+/* focus effect */
+.booking-box input:focus {
+  outline: none;
+  border: 2px solid #000;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+
+/* ================= BUTTON ================= */
+.booking-box button {
+  width: 100%;
+  padding: 18px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.booking-box button:hover {
+  background: #111;
+}
+
+
+/* ================= AUTOCOMPLETE ================= */
+.suggestions {
+  position: absolute;
+  width: 100%;
+  background: #1a1a1a;     /* dark grey */
+  border: 1px solid #555;
+  border-radius: 10px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.suggestions div {
+  padding: 12px 14px;
+  cursor: pointer;
+  color: #eee;
+  transition: 0.2s;
+}
+
+.suggestions div:hover {
+  background: #2a2a2a;
+}
+
+
+/* ================= GUJARAT SECTION ================= */
+.gujarat-section {
+  padding: 100px 80px;
+  background: #000;
+}
+
+.gujarat-container {
+  display: flex;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+}
+
+.gujarat-map {
+  flex: 1;
+  height: 340px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+}
+
+.gujarat-text {
+  flex: 1;
+}
+
+.gujarat-text h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.gujarat-text p {
+  color: #aaa;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* stats */
+.gujarat-stats {
+  display: flex;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.gujarat-stats h3 {
+  font-size: 30px;
+}
+
+.gujarat-stats span {
+  color: #777;
+}
+
+/* ================= PROMO SECTION ================= */
+
+
+
+/* glowing corner */
+.promo-section {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.promo-card {
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.promo-card:hover {
+  transform: translateY(-5px);
+  border-color: white;
+}
+
+.promo-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: white;
+  color: black;
+  cursor: pointer;
+}
+
+.promo-card.highlight {
+  background: linear-gradient(135deg, #fff, #ddd);
+  color: black;
+}
+
+.stats-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #0a0a0a;
+}
+
+.stats-section h2 {
+  margin-bottom: 40px;
+  font-size: 26px;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  width: 200px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  border-color: white;
+}
+
+.stat-card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: #aaa;
+  font-size: 14px;
+}
+/* ================= FOOTER ================= */
+.footer {
+  background: #f2f2f2;
+  color: #111;
+  padding: 70px 80px 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.footer h4 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.footer p {
+  color: #555;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.footer p:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  color: #777;
+}
+/* FORCE PURE BLACK LOCATION INPUTS */
+.booking-box input {
+  background: #000 !important;
+  color: #fff !important;
+  border: 3px solid #fff !important;
+  padding: 26px !important;
+  border-radius: 16px !important;
+  font-size: 19px !important;
+}
+
+/* remove browser default styles */
+.booking-box input:-webkit-autofill,
+.booking-box input:-webkit-autofill:hover,
+.booking-box input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #000 inset !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+/* placeholder */
+.booking-box input::placeholder {
+  color: #777 !important;
+}
+
+.features {
+  padding: 60px 20px;
+  text-align: center;
+  background: #0a0a0a;
+}
+
+.features h2 {
+  margin-bottom: 30px;
+}
+
+.features-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  width: 250px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  border-color: #fff;
+}
+
+.feature span {
+  font-size: 28px;
+}
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  font-size: 22px;
+  text-decoration: none;
+  color: #111;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: #000;
+}

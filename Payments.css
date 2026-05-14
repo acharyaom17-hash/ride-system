@@ -1,0 +1,350 @@
+/* ================= PAGE ================= */
+.payment-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 40px;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ================= BOX ================= */
+.payment-box {
+  background: #111;
+  padding: 40px;
+  width: 520px;
+  border-radius: 20px;
+  border: 1px solid #222;
+  text-align: center;
+  animation: slideUp 0.5s ease;
+}
+
+/* ================= SUMMARY ================= */
+.summary {
+  background: #0f0f0f;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border: 1px solid #222;
+}
+
+.route {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.price {
+  margin-top: 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ================= METHODS ================= */
+.method-row {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.method-row button {
+  flex: 1;
+  padding: 14px;
+  background: #0f0f0f;
+  border: 1px solid #333;
+  color: #aaa;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.method-row button:hover {
+  border-color: #4da6ff;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.method-row button.active {
+  background: white;
+  color: black;
+  border-color: white;
+}
+
+/* ================= INPUTS ================= */
+.pay-input,
+.card-form input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  background: #0f0f0f;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.pay-input:focus,
+.card-form input:focus {
+  border-color: #4da6ff;
+  box-shadow: 0 0 8px rgba(77, 166, 255, 0.4);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+/* ================= CARD PREVIEW ================= */
+.card-preview {
+  background: linear-gradient(135deg, #1e1e1e, #333);
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  text-align: left;
+  font-size: 15px;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ================= QR BUTTON ================= */
+.scan-btn {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #0f0f0f;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.scan-btn:hover {
+  background: white;
+  color: black;
+  transform: scale(1.02);
+}
+
+/* QR scanner box */
+#reader {
+  margin: 10px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  animation: fadeIn 0.4s ease;
+}
+
+/* ================= BUTTON ================= */
+.confirm-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #4da6ff, #1e90ff);
+  color: white;
+  border: none;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.confirm-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(77, 166, 255, 0.4);
+}
+
+/* ================= ERROR ================= */
+.error {
+  background: rgba(255, 0, 0, 0.15);
+  border: 1px solid #ff4d4d;
+  color: #ff4d4d;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* MAIN CONTAINER */
+.payment-container {
+  display: flex;
+  gap: 40px;
+  max-width: 900px;
+  width: 100%;
+}
+
+/* LEFT */
+.payment-left {
+  flex: 1;
+}
+
+.summary-card {
+  background: #0f0f0f;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+
+.big-price {
+  font-size: 32px;
+  margin-top: 15px;
+}
+
+/* RIGHT */
+.payment-right {
+  flex: 1.2;
+  background: #111;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+
+/* UPI BOX */
+.upi-box {
+  margin-top: 20px;
+}
+
+/* CARD BOX */
+.card-box {
+  margin-top: 20px;
+}
+
+/* DIVIDER */
+.divider {
+  text-align: center;
+  margin: 15px 0;
+  color: #888;
+}
+
+/* BUTTON IMPROVE */
+.confirm-btn {
+  margin-top: 20px;
+}
+.card-preview {
+  background: linear-gradient(135deg, #1e1e1e, #333);
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.upi-logos,
+.card-logos {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.upi-logos img,
+.card-logos img {
+  width: 40px;
+  height: 40px;
+}
+.success-screen {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-box {
+  text-align: center;
+  background: #111;
+  padding: 50px;
+  border-radius: 20px;
+  border: 1px solid #222;
+  animation: fadeIn 0.5s ease;
+}
+
+.checkmark {
+  font-size: 60px;
+  color: #4dff88;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+/* DEFAULT BUTTON */
+.option-group button {
+  flex: 1;
+  padding: 12px;
+  background: #0f0f0f;
+  border: 1px solid #333;
+  color: #aaa;              /* 🔥 faded text */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.option-group button:hover {
+  border-color: white;
+  color: white;
+}
+
+/* ACTIVE BUTTON */
+.option-group button.active {
+  background: white;
+  color: black;
+  border-color: white;
+  font-weight: 600;
+}
+/* DEFAULT BUTTON */
+.method-row button {
+  flex: 1;
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  color: #ccc;   /* 🔥 visible default */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* HOVER */
+.method-row button:hover {
+  color: white;
+  border-color: white;
+}
+
+/* ACTIVE BUTTON */
+.method-row button.active {
+  background: white !important;
+  color: black !important;   /* 🔥 MOST IMPORTANT FIX */
+  border-color: white;
+  font-weight: 600;
+}
